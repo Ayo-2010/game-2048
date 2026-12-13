@@ -2,6 +2,14 @@
 
 The sliding tile puzzle. Combine matching numbers until a tile reaches 2048.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Arrow keys, WASD and swipe controls
